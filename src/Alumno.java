@@ -26,8 +26,7 @@ public class Alumno {
     }
 
     public String generarFicha(){
-        String grado = ciclo == Ciclo.SMR?GRADO_MEDIO:GRADO_SUPERIOR; 
-          
+        String grado = ciclo == Ciclo.SMR?GRADO_MEDIO:GRADO_SUPERIOR;  
 
         return String.format(FICHA, nombre, ciclo, grado, becado?MSG_BECADO:MSG_NO_BECADO);
     }
